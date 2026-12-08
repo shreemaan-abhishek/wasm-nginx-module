@@ -46,7 +46,7 @@ jobs:
       - name: Get dependencies
         run: |
           sudo apt install -y cpanminus build-essential libncurses5-dev libreadline-dev libssl-dev perl luarocks libubsan1
-          sudo luarocks install lua-resty-http > build.log 2>&1 || (cat build.log && exit 1)
+          sudo luarocks install lua-resty-http 0.17.2 > build.log 2>&1 || (cat build.log && exit 1)
 
           wget https://github.com/tinygo-org/tinygo/releases/download/v0.22.0/tinygo_0.22.0_amd64.deb
           sudo dpkg -i tinygo_0.22.0_amd64.deb
