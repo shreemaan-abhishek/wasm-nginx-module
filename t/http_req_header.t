@@ -663,7 +663,7 @@ location /t {
 --- response_body
 ok
 --- grep_error_log eval
-qr/get request header: [^,]+/
+qr/get request header: [^,]*[^\s,]/
 --- grep_error_log_out
 get request header: :scheme http
 get request header: :path /t
