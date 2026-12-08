@@ -668,7 +668,7 @@ qr/get request header: [^,]+/
 get request header: :scheme http
 get request header: :path /t
 get request header: :method GET
-get request header: :authority 
+get request header: :authority
 --- no_error_log
 [error]
 [alert]

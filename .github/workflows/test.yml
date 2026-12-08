@@ -38,7 +38,7 @@ jobs:
       - name: Install rust
         uses: actions-rs/toolchain@v1
         with:
-          toolchain: stable
+          toolchain: 1.83.0
           target: wasm32-wasi
           default: true
           override: true
